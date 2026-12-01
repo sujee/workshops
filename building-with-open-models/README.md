@@ -54,6 +54,10 @@ See the [agent-1](agent-1/README.md) example.
 
 ✅ **Checkpoint:** `agent-1` answers a question by calling its `add` tool.
 
+## 4 - Coding with Open Models
+
+See [coding with open models](../coding-with-open-models/README.md)
+
 ## 📚 Reference
 
 ### Run Models Locally
