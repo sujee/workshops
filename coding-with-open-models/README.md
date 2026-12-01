@@ -16,10 +16,10 @@
 
 ## Install a coding agent
 
+- [OpenCode](opencode.md)
 - Claude Code
 - Codex
 - Cursor
-- OpenCode
 - Cline
 
 
