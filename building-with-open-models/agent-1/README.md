@@ -53,6 +53,13 @@ uv run main.py "What is 21 + 21? Use the add tool."
 
 Without uv, use `python main.py` with the virtualenv activated.
 
+Sample output:
+
+```
+Question: Add 10 and 32 using the tool.
+Answer: The sum of 10 and 32 is 42.
+```
+
 ## What's inside
 
 - `main.py` - creates the model, the `add` tool, and the deep agent, then asks one question.

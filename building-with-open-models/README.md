@@ -2,11 +2,9 @@
 
 A hands-on workshop on accessing, exploring and building applications with open models.
 
-**Conventions Used**
-🛠️ - Action |  ✅ - Checkpoint |  📚 - Reference
+**Conventions used:** 🛠️ Action | ✅ Checkpoint | 📚 Reference
 
-
-##  🛠️ 1 - Get Access to an Open Model
+## 🛠️ 1 - Get Access to an Open Model
 
 **Goal:** Get access to at least one open model that you can use throughout this workshop.
 
@@ -19,12 +17,12 @@ We will use API access for this workshop.
 
 Resources for discovering models and inference providers:
 
-- [models.dev](https://models.dev/models/) - Extensive catalog of models and providers.
+- [models.dev](https://models.dev/models/) - extensive catalog of models and providers.
 - [openmodels.run](https://openmodels.run/)
 
-**Free tier API access**
+**Free-tier API access**
 
-Check these lists for free tier list
+Check these lists for free-tier providers:
 
 - https://github.com/12britz/awesome-free-models#-free-api-providers
 - https://github.com/mnfst/awesome-free-llm-apis
@@ -35,24 +33,34 @@ We will use **[OpenRouter](https://openrouter.ai/)** for free access.
 
 - [ ] Go to [OpenRouter](https://openrouter.ai/)
 - [ ] Create an account and generate an API key.
-- [ ] Identify a model you want to use.
+- [ ] Identify a model you want to use. We will use Nemotron 3.5 Lightning below.
 - [ ] Note down the model ID and API base URL.
 
-You are now ready to make your first API call!
+✅ **Checkpoint:** You have an API key and know which model you will use.
 
-## 2 - API call
+## 🛠️ 2 - Call the Model from the API
 
-See [access model via API](api.md)
+**Goal:** Test your API key with `curl`, then call the same model from a small Python program.
 
-## 3 - Agent
+See [Accessing a Model via API](api.md).
 
-## 📚 Reference:
+✅ **Checkpoint:** The `curl` request returns a completion and `api-1` runs.
+
+## 🛠️ 3 - Build an Agent
+
+**Goal:** Give the model a tool and let it decide when to use it.
+
+See the [agent-1](agent-1/README.md) example.
+
+✅ **Checkpoint:** `agent-1` answers a question by calling its `add` tool.
+
+## 📚 Reference
 
 ### Run Models Locally
 
 You can also download and run open models on your own hardware.
 
-**Action:**
+🛠️ **Action:**
 
 - [ ] Install Ollama or LM Studio.
 - [ ] Select and download a model suitable for your hardware.

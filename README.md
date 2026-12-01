@@ -13,6 +13,10 @@ LLM inference, developer tools, and physical AI.
 
 ## Workshops
 
+### [Building with Open Models](building-with-open-models/README.md)
+
+Access open models through an API and build your first agent
+
 ### [Coding with Open Models](coding-with-open-models/README.md)
 
 Pair your favorite coding agent with open models
