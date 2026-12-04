@@ -46,7 +46,7 @@ See [Accessing a Model via API](api.md).
 
 ✅ **Checkpoint:** The `curl` request returns a completion and `api-1` runs.
 
-## 🛠️ 3 - Build an Agent
+## 🛠️ 3 - Build a Starter Agent
 
 **Goal:** Give the model a tool and let it decide when to use it.
 
@@ -54,7 +54,15 @@ See the [agent-1](agent-1/README.md) example.
 
 ✅ **Checkpoint:** `agent-1` answers a question by calling its `add` tool.
 
-## 4 - Coding with Open Models
+## 🛠️ 4 - Research with a Deep Agent
+
+**Goal:** Let the agent research a question on the web and write a report.
+
+See the [agent-2-research](agent-2-research/README.md) example. It starts with DuckDuckGo search, which needs no search API key, and then shows the same agent with [Tavily](agent-2-research/tavily.md).
+
+✅ **Checkpoint:** The agent saves a report to `output/report.md`.
+
+## 5 - Coding with Open Models
 
 See [coding with open models](../coding-with-open-models/README.md)
 

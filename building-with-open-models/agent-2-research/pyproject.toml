@@ -1,0 +1,15 @@
+[project]
+name = "agent-2-research"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "deepagents>=0.7.0",
+    "langchain-openai>=1.0.0",
+    "python-dotenv>=1.2.4",
+    "ddgs>=9.0",
+    "tavily-python>=0.7.0",
+    "httpx>=0.28",
+    "trafilatura>=2.4.0",
+    # trafilatura imports a urllib3 helper that prints a warning when pysocks is missing.
+    "pysocks>=1.7",
+]
