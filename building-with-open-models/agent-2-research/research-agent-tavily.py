@@ -100,12 +100,16 @@ agent = create_deep_agent(
 
 
 def save_files(files, output_dir):
-    """Copy the text files from the agent's virtual filesystem to a local folder."""
+    """Save the report to the output folder, and the agent's other files to output/tmp."""
     output_dir = output_dir.resolve()
     for path, data in files.items():
         if data.get("encoding", "utf-8") != "utf-8":
             continue
-        target = (output_dir / path.lstrip("/")).resolve()
+        if path == REPORT_PATH:
+            target = output_dir / "report.md"
+        else:
+            target = output_dir / "tmp" / path.lstrip("/").removeprefix("tmp/")
+        target = target.resolve()
         if not target.is_relative_to(output_dir):
             continue
         target.parent.mkdir(parents=True, exist_ok=True)

@@ -38,7 +38,8 @@ With no arguments, the agent answers the default question in three steps:
 2. **Write the report.** The agent saves a Markdown report with a title, a short summary, sections
    with the key facts, and a list of sources.
 3. **Reply.** The agent prints a short summary of the findings and the sources, and the program
-   saves the report to `output/report.md`.
+   saves the files. The report goes to `output/report.md`. Any other files the agent saved, such
+   as its search results, go to `output/tmp/`.
 
 You see each step in the terminal:
 
